@@ -1,0 +1,33 @@
+{
+ "n": 5088,
+ "name": "Illustrated Watercolour Guide",
+ "function": "Interactive illustrated watercolour guide with educational guidance, myths and truths and FAQs",
+ "palette": "#70d6ff",
+ "layout": "strip",
+ "port": 50880,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (watercolour illustrations)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 16 q26 32 26 52 a26 26 0 1 1-52 0 q0-20 26-52 Z\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 74 q14 10 28 0\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"92\" cy=\"96\" r=\"6\" fill=\"#70d6ff\" opacity=\"0.5\"/></svg>"
+}
